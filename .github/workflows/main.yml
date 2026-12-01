@@ -25,5 +25,5 @@ jobs:
           context: .
           push: true
           tags: |
-            usfmah/still-alive:latest
-            usfmah/still-alive:${{ github.sha }}
+            usfmahh/still-alive:latest
+            usfmahh/still-alive:${{ github.sha }}
